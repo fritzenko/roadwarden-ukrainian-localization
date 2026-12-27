@@ -1,0 +1,4 @@
+# Файли зберігаються байт у байт.
+* -text
+*.png binary
+game/tl/** linguist-generated
